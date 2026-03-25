@@ -1,0 +1,17 @@
+VERSÃO CORRIGIDA
+
+Correções feitas:
+- Ao confirmar um agendamento válido, aparece aviso visual de sucesso
+- Depois disso, o app redireciona para o WhatsApp da clínica automaticamente
+- Também ficou um botão "Abrir WhatsApp agora" na tela de sucesso
+- Mantidas as regras:
+  * Segunda a quinta: retorno direto com a clínica
+  * Sexta: 08:00 às 12:00 e 14:00 às 17:00
+  * Sábado: 08:00 às 12:00
+  * Domingo: sem atendimento
+
+API:
+https://script.google.com/macros/s/AKfycbya5L-uGfXbEA75uFp9Oxz9o8YBzIkq02sODsPnzef_V7qAqmuXAPFwtP43GlQlEmRAPA/exec
+
+WhatsApp:
+73981168713
